@@ -13,6 +13,8 @@ Sitio web portafolio para profesionales de Análisis de Datos y BI, construido c
 - **Responsive** desde móvil hasta desktop
 - **Glassmorphism** en tarjetas con efecto de vidrio
 
+
+<!--
 ## Personalización
 
 Todos los datos editables se encuentran en `src/data/portfolioData.ts`. Busca los comentarios `TODO:` para reemplazar:
@@ -108,6 +110,7 @@ npm run deploy
 ```
 
 Para actualizar el sitio publicado.
+-->
 
 ## Stack
 
