@@ -1,6 +1,6 @@
 # Portfolio — Data Analytics & Business Intelligence
 
-Sitio web portafolio para profesionales de Análisis de Datos y BI, construido con React (Vite), Tailwind CSS, Lucide React y Framer Motion.
+Sitio web portafolio profesional, construido con React (Vite), Tailwind CSS, Lucide React y Framer Motion.
 
 ## Características
 
