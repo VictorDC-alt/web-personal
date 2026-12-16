@@ -10,6 +10,8 @@ import {
   TrendingUp,
   X,
   FolderDown,
+  Youtube,
+  PlayCircle,
 } from 'lucide-react';
 import { useState } from 'react';
 import type { Project } from '@/data/portfolioData';
@@ -21,6 +23,8 @@ const iconMap: Record<string, typeof Github> = {
   BarChart3,
   LayoutDashboard,
   FolderDown,
+  Youtube,
+  PlayCircle,
 };
 
 type Props = {

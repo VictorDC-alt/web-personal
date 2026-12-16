@@ -121,8 +121,8 @@ export const projects = [
       { label: 'Fuentes de datos integradas', value: '6' },
     ],
     links: [
-      { label: 'Ver Dashboard Interactivo', url: 'https://github.com/VictorDC-alt/Dashboard-de-Analisis---AWS-SaaS', icon: 'ExternalLink' },
-      { label: 'Ver Código/SQL en GitHub', url: 'https://github.com/VictorDC-alt/Dashboard-de-Analisis---AWS-SaaS', icon: 'Github' },
+      { label: 'Demostracion de Dashboard', url: 'https://www.youtube.com/watch?v=8vPzcNPqWIg', icon: 'Youtube' },
+      { label: 'Ver Repositorio', url: 'https://github.com/VictorDC-alt/Dashboard-de-Analisis---AWS-SaaS', icon: 'Github' },
     ],
   },
   {
@@ -142,10 +142,12 @@ export const projects = [
       { label: 'Automatización de cálculo', value: '80%' },
     ],
     links: [
+      { label: 'Ver Proyecto', url: 'https://www.youtube.com/watch?v=tz87jx4W66k', icon: 'Youtube' },
       { label: 'Ver Repositorio', url: 'https://github.com/VictorDC-alt/Decisiones-simulador_marklog#funcionalidades-de-la-plantilla', icon: 'Github' },
       { label: 'Descargar Plantilla', url: 'https://drive.google.com/drive/folders/1ekdsS0IWl5hCW5En_Cmi8G_6JAMajhM0', icon: 'FolderDown' },
     ],
   },
+  /* 
   {
     id: 3,
     title: 'Proyección Financiera y Dashboard de Ventas Multirregión',
@@ -166,6 +168,7 @@ export const projects = [
       { label: 'Ver Reporte NovyPro', url: '#', icon: 'LayoutDashboard' },
     ],
   },
+  */
 ];
 
 /* ============================================================
