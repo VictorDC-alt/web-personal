@@ -84,7 +84,9 @@ export const socialLinks = [
 
 export const skills = {
   dataBI: [
-    { name: 'Power BI (DAX, Power Query)', level: 'Intermedio' },
+    { name: 'Power BI', level: 'Intermedio' },
+    { name: 'Power Query', level: 'Intermedio' },
+    { name: 'DAX', level: 'Intermedio' },
     { name: 'Tableau', level: 'Intermedio' },
     { name: 'Excel Avanzado', level: 'Avanzado' },
   ],
@@ -104,13 +106,13 @@ export const skills = {
 export const projects = [
   {
     id: 1,
-    title: 'Dashboard de Optimización de Cadena de Suministro Internacional',
+    title: '𝐷𝑎𝑠ℎ𝑏𝑜𝑎𝑟𝑑 𝑑𝑒 𝐴𝑛𝑎́𝑙𝑖𝑠𝑖𝑠 --- 𝐴𝑊𝑆-𝑆𝑎𝑎𝑆',
     category: 'Logística & Supply Chain',
-    tools: ['Power BI', 'SQL', 'Excel'],
+    tools: ['Power BI', 'Excel'],
     problem:
       'Tiempos de despacho elevados en envíos de comercio exterior, generando costos operativos crecientes y insatisfacción de clientes internacionales.',
     solution:
-      'Modelado de datos en esquema estrella con SQL, integrando fuentes logísticas múltiples. Dashboard dinámico en Power BI con KPIs de tiempos de tránsito, eficiencia de rutas y costos por envío.',
+      'Modelado de datos en esquema estrella, integrando fuentes logísticas múltiples. Dashboard dinámico en Power BI con KPIs.',
     impact:
       'Identificación de reducciones del 12% en tiempos muertos mediante optimización de rutas y priorización de envíos críticos.',
     metrics: [
@@ -119,29 +121,29 @@ export const projects = [
       { label: 'Fuentes de datos integradas', value: '6' },
     ],
     links: [
-      { label: 'Ver Dashboard Interactivo', url: '#', icon: 'ExternalLink' },
-      { label: 'Ver Código/SQL en GitHub', url: '#', icon: 'Github' },
+      { label: 'Ver Dashboard Interactivo', url: 'https://github.com/VictorDC-alt/Dashboard-de-Analisis---AWS-SaaS', icon: 'ExternalLink' },
+      { label: 'Ver Código/SQL en GitHub', url: 'https://github.com/VictorDC-alt/Dashboard-de-Analisis---AWS-SaaS', icon: 'Github' },
     ],
   },
   {
     id: 2,
-    title: 'Análisis de Churn y Segmentación de Clientes E-Commerce',
-    category: 'Customer Analytics',
-    tools: ['Python', 'SQL', 'Tableau'],
+    title: '𝐹𝑟𝑎𝑚𝑒𝑤𝑜𝑟𝑘 𝑝𝑎𝑟𝑎 𝑑𝑒𝑐𝑖𝑠𝑖𝑜𝑛𝑒𝑠 𝑎𝑛𝑎𝑙𝑖́𝑡𝑖𝑐𝑎𝑠 𝑒𝑛 𝑀𝑎𝑟𝑘𝑙𝑜𝑔',
+    category: 'Logística & Supply Chain',
+    tools: ['Excel', 'VBA'],
     problem:
-      'Pérdida recurrente de clientes en una tienda digital con tasa de churn mensual superior al 15%, afectando la rentabilidad y el LTV.',
+      'Toma de decisiones logísticas complejas bajo presión de tiempo en el simulador Marklog, donde calcular manualmente pronósticos de demanda, costos de flete y niveles óptimos de inventario aumenta el riesgo de errores humanos y quiebres de stock.',
     solution:
-      'Análisis exploratorio de datos (EDA) en Python con Pandas y Seaborn. Clusterización RFM (Recency, Frequency, Monetary) para segmentar clientes y predecir riesgo de abandono. Visualización de resultados en Tableau.',
+      'Desarrollo de una plantilla analítica en Excel automatizada con macros (VBA) que proyecta la demanda futura con base en datos históricos, compara costos entre medios de transporte y sugiere cantidades óptimas de pedido, incluyendo una versión alternativa sin macros.',
     impact:
-      'Segmentación de 4 clústeres de clientes con identificación de segmentos de alto riesgo, habilitando campañas de retención focalizadas.',
+      'Reducción drástica del tiempo de análisis entre rondas de simulación y mitigación de errores de cálculo, facilitando decisiones respaldadas por datos para optimizar el nivel de servicio y los costos logísticos.',
     metrics: [
-      { label: 'Tasa de churn inicial', value: '15%' },
-      { label: 'Clústeres identificados', value: '4' },
-      { label: 'Variables analizadas', value: '18' },
+      { label: 'Modos de transporte evaluados', value: '4' },
+      { label: 'Versiones (con y sin macros)', value: '2' },
+      { label: 'Automatización de cálculo', value: '80%' },
     ],
     links: [
-      { label: 'Ver Notebook', url: '#', icon: 'FileCode2' },
-      { label: 'Ver Reporte', url: '#', icon: 'BarChart3' },
+      { label: 'Ver Repositorio', url: 'https://github.com/VictorDC-alt/Decisiones-simulador_marklog#funcionalidades-de-la-plantilla', icon: 'Github' },
+      { label: 'Descargar Plantilla', url: 'https://drive.google.com/drive/folders/1ekdsS0IWl5hCW5En_Cmi8G_6JAMajhM0', icon: 'FolderDown' },
     ],
   },
   {

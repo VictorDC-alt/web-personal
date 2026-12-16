@@ -9,6 +9,7 @@ import {
   Lightbulb,
   TrendingUp,
   X,
+  FolderDown,
 } from 'lucide-react';
 import { useState } from 'react';
 import type { Project } from '@/data/portfolioData';
@@ -19,6 +20,7 @@ const iconMap: Record<string, typeof Github> = {
   FileCode2,
   BarChart3,
   LayoutDashboard,
+  FolderDown,
 };
 
 type Props = {
