@@ -1,5 +1,5 @@
 import fotoPerfil from '../assets/perfil/foto_perfil.jpeg';
-import archivoCv from '../assets/cv/CV-Diaz_Cristobal_Emerson_Victor.pdf';
+import archivoCv from '../assets/cv/CV-Emerson-Victor-Diaz-Cristobal.pdf';
 
 /* ============================================================
    PORTFOLIO DATA — Replace all placeholder values below
